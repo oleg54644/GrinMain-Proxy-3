@@ -1,14 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <style name="Theme.GrinMainProxy" parent="Theme.MaterialComponents.DayNight.NoActionBar">
-        <item name="colorPrimary">#FF3333</item>
-        <item name="colorPrimaryVariant">#CC0000</item>
-        <item name="colorOnPrimary">#FFFFFF</item>
-        <item name="android:windowBackground">@color/bg_dark</item>
-        <item name="android:statusBarColor">#0A0A0A</item>
-        <item name="android:navigationBarColor">#0A0A0A</item>
-    </style>
-    <style name="Theme.GrinMainProxy.Splash" parent="Theme.GrinMainProxy">
-        <item name="android:windowFullscreen">true</item>
-    </style>
-</resources>
+
