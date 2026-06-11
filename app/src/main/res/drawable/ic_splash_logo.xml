@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="220dp" android:height="220dp"
+    android:viewportWidth="220" android:viewportHeight="220">
+    <!-- Body / TV -->
+    <path android:fillColor="#2A2A2A"
+        android:pathData="M40,60 L180,60 L180,160 L40,160 Z"/>
+    <path android:fillColor="#1A1A1A"
+        android:pathData="M50,70 L170,70 L170,150 L50,150 Z"/>
+    <!-- Angry face -->
+    <path android:fillColor="#CC2200"
+        android:pathData="M110,80 m-30,0 a30,35 0 1,0 60,0 a30,35 0 1,0 -60,0"/>
+    <!-- Eyes -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M95,88 L103,82 L107,92 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M125,88 L117,82 L113,92 Z"/>
+    <!-- Mouth -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#FFFFFF" android:strokeWidth="2"
+        android:pathData="M92,102 L110,96 L128,102"/>
+    <!-- Fists -->
+    <path android:fillColor="#CC2200"
+        android:pathData="M20,80 L42,75 L45,95 L22,100 Z"/>
+    <path android:fillColor="#CC2200"
+        android:pathData="M178,75 L200,80 L198,100 L175,95 Z"/>
+    <!-- Legs -->
+    <path android:fillColor="#334466"
+        android:pathData="M75,160 L95,160 L95,190 L75,190 Z"/>
+    <path android:fillColor="#334466"
+        android:pathData="M125,160 L145,160 L145,190 L125,190 Z"/>
+    <!-- Boots -->
+    <path android:fillColor="#2A1A00"
+        android:pathData="M70,188 L100,188 L100,198 L70,198 Z"/>
+    <path android:fillColor="#2A1A00"
+        android:pathData="M120,188 L150,188 L150,198 L120,198 Z"/>
+    <!-- Glow -->
+    <path android:fillColor="#FF330044"
+        android:pathData="M40,60 L180,60 L180,65 L40,65 Z"/>
+</vector>

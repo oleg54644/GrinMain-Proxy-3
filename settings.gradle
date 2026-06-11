@@ -1,0 +1,2 @@
+rootProject.name = "GrinMainProxy"
+include ':app'

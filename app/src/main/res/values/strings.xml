@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GrinMain Proxy</string>
+    <string name="btn_connect">ВКЛЮЧИТЬ</string>
+    <string name="btn_disconnect">ОТКЛЮЧИТЬ</string>
+    <string name="proxy_channel_id">proxy_service</string>
+    <string name="proxy_channel_name">GrinMain Proxy Service</string>
+    <string name="notification_title">GrinMain Proxy</string>
+    <string name="notification_active">Прокси активен</string>
+    <string name="notification_inactive">Прокси отключён</string>
+    <string name="status_connected">ПОДКЛЮЧЕНО</string>
+    <string name="status_disconnected">ОТКЛЮЧЕНО</string>
+    <string name="status_connecting">ПОДКЛЮЧЕНИЕ...</string>
+</resources>
